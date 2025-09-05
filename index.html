@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>🎃 Halloween Reading Exercises</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">🎃 Halloween Reading</div>
+  <nav class="actions">
+    <button id="bwBtn" class="pill">Black & White</button>
+    <button id="guideBtn" class="pill">Teacher Guide</button>
+    <button id="homeBtn" class="pill"></button>
+  </nav>
+</header>
+
+<main id="app">
+  <!-- Контейнеры экранов -->
+  <section id="menuView" class="view"></section>
+
+  <section id="storyView" class="view hidden">
+    <button class="backBtn" id="backFromStory">◀ Back</button>
+    <div class="storyHead">
+      <img id="storyImg" class="storyImg" alt="Story image" />
+      <div class="storyTextWrap">
+        <h2 id="storyTitle"></h2>
+        <div id="storyLevel" class="level"></div>
+        <div id="storyText" class="storyText"></div>
+        <button id="toTasksBtn" class="cta">Go to Tasks ▸</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="tasksView" class="view hidden">
+    <button class="backBtn" id="backFromTasks">◀ Back</button>
+    <div class="tasksGrid">
+      <!-- ЛЕВАЯ КОЛОНКА: картинка + ДУБЛЬ ТЕКСТА (скролл) -->
+      <aside class="leftPane">
+        <img id="tasksImg" class="storyImg" alt="Story image" />
+        <h4 class="refTitle">Reference Text</h4>
+        <div id="refText" class="refText"></div>
+      </aside>
+      <!-- ПРАВАЯ КОЛОНКА: вопросы -->
+      <section class="rightPane">
+        <div class="stageBadge" id="stageBadge">True / False</div>
+        <div id="qArea"></div>
+        <div class="qActions">
+          <button id="skipBtn" class="pill ghost">Skip</button>
+        </div>
+      </section>
+    </div>
+  </section>
+</main>
+
+<!-- Teacher Guide -->
+<dialog id="guideDlg">
+  <h3>Teacher Guide</h3>
+  <ul>
+    <li>Pick a text in the menu.</li>
+    <li>Read the text. Tap <b>Go to Tasks</b>.</li>
+    <li>Questions are shown in order
+      <ul>
+        <li>if the answer is correct it lights green</li>
+        <li>if its not correct-it stays. You can skip the question by tapping <b>Skip</b>.</li>
+      </ul>
+    </li>
+    <li>In short answer questions,type the short answer and tap  <b>Check</b>.</li>
+    <li>In the end you are going to see «Speaking Questions».</li>
+    <li>You can find the initial text under the picture.</li>
+  </ul>
+  <div class="dlgActions">
+    <button id="guideOk" class="cta small">OK</button>
+  </div>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
